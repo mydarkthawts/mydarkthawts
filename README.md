@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @mydarkthawts
-- 👀 I’m interested in C++, C, Linux, BSD, OrangePi, RaspberryPi, and Full-Stack Engineering.
-- 💞️ I’m looking to collaborate on anything I can be of use to. Mostly open source.
-- 📫 You can reach out to me here or tag me elsewhere.
+- 👀 I’m interested in C++, C, Linux, BSD, and Full-Stack Engineering.
 
 <!---
 mydarkthawts/mydarkthawts is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
